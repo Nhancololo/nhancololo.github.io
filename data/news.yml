@@ -1,4 +1,28 @@
 # Newest entries are shown first, whatever the order here.
+- date: "2026-12-23"
+  text:
+    en: >-
+      Enrolment is open for the 2027 summer course Introduction to Spatial
+      Statistics at IME-USP (60 hours, online), from 4 January to 19 February
+      2027, Mondays, Wednesdays and Fridays, 18:00–21:00 (São Paulo time).
+    pt: >-
+      Inscrições abertas para o curso de verão de 2027 Introdução à
+      Estatística Espacial, no IME-USP (60 horas, a distância), de 4 de
+      Janeiro a 19 de Fevereiro de 2027, às segundas, quartas e sextas,
+      das 18h às 21h (hora de São Paulo).
+  url: https://verao.ime.usp.br/index.php/turmas/apresentacao.php
+  
+- date: "2026-12-23"
+  text:
+    en: >-
+      The book Introdução à Estatística Espacial has been updated with new
+      content, including a chapter on INLA and applications with sdmTMB.
+    pt: >-
+      O livro Introdução à Estatística Espacial foi actualizado com novos
+      conteúdos, incluindo um capítulo sobre o INLA e aplicações com o
+      sdmTMB.
+  url: https://introducao-a-estatistica-espacial.netlify.app/
+  
 - date: "2026-11-13"
   text:
     en: >-
@@ -10,6 +34,7 @@
       geográfica e temporalmente multiescala foi aceite na Stochastic
       Environmental Research and Risk Assessment.
   url: https://doi.org/10.1007/s00477-026-03423-8
+  
 - date: "2026-07"
   text:
     en: Back in São Paulo after the visiting period at Universitat Jaume I.
@@ -19,17 +44,4 @@
     en: The petioleFborder article was published in Plant Biosystems.
     pt: O artigo sobre o petioleFborder foi publicado na Plant Biosystems.
   url: https://doi.org/10.1007/s44473-026-00186-6
-- date: "2026-03"
-  text:
-    en: >-
-      The book Introdução à Estatística Espacial, from the IME-USP summer
-      course, is available online.
-    pt: >-
-      O livro Introdução à Estatística Espacial, resultado do curso de verão
-      do IME-USP, está disponível em linha.
-  url: https://introducao-a-estatistica-espacial.netlify.app/
-- date: "2026-01"
-  text:
-    en: Taught the summer course Introduction to Spatial Statistics at IME-USP.
-    pt: Leccionei o curso de verão Introdução à Estatística Espacial no IME-USP.
-  url: https://uspdigital.usp.br/apolo/apoObterAtividade?cod_oferecimentoatv=136584
+
