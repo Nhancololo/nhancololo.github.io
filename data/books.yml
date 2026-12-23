@@ -1,0 +1,21 @@
+- title: "Introdução à Estatística Espacial: teoria e aplicações com R"
+  authors: [Nhancololo A. M., Scalon J. D., Alencar A. P.]
+  cover: assets/capa.jpg
+  publisher: Zenodo
+  year: 2026
+  doi: 10.5281/zenodo.19256838
+  url: https://introducao-a-estatistica-espacial.netlify.app/
+- title: petioleFborder
+  software: true
+  url: https://doi.org/10.1007/s44473-026-00186-6
+  note:
+    en: R package for automatic petiole detection from leaf contours
+    pt: Pacote R para detecção automática de pecíolos em contornos foliares
+#- title: HGWR
+#  software: true
+#  url: https://nhancololo.github.io/HGWR/
+#  note: {en: R package, pt: Pacote R}
+#- title: metricRoadRisk
+#  software: true
+#  url: https://nhancololo.github.io/metricRoadRisk/
+#  note: {en: R package, pt: Pacote R}

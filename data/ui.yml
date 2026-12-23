@@ -1,0 +1,55 @@
+# Interface labels
+home: {en: Home, pt: Início}
+publications: {en: Publications, pt: Publicações}
+presentations: {en: Talks, pt: Apresentações}
+teaching: {en: Teaching, pt: Ensino}
+materials: {en: Materials, pt: Materiais}
+news: {en: News, pt: Notícias}
+cv: {en: CV, pt: CV}
+contact: {en: Contact, pt: Contacto}
+menu: {en: Menu, pt: Menu}
+skip: {en: Skip to content, pt: Saltar para o conteúdo}
+switch: {en: Português, pt: English}
+now: {en: Now in, pt: Actualmente em}
+path: {en: Where I have studied and worked,
+       pt: Onde estudei e trabalhei}
+map_label: {en: Map of places of study and work,
+            pt: Mapa dos locais de estudo e trabalho}
+whole_map: {en: Show all, pt: Ver tudo}
+latest_news: {en: Recent news, pt: Notícias recentes}
+all_news: {en: All news, pt: Todas as notícias}
+recent_pubs: {en: Recent publications, pt: Publicações recentes}
+all_pubs: {en: All publications, pt: Todas as publicações}
+research: {en: Research, pt: Investigação}
+awards: {en: Honors and awards, pt: Distinções}
+filter: {en: "Filter by title, author, journal or year",
+         pt: "Filtrar por título, autor, revista ou ano"}
+no_match: {en: No publication matches this filter.,
+           pt: Nenhuma publicação corresponde ao filtro.}
+published: {en: Journal articles, pt: Artigos em revistas}
+in_press: {en: In press, pt: No prelo}
+accepted: {en: Accepted, pt: Aceites}
+review: {en: Submitted or under revision, pt: Submetidos ou em revisão}
+preparation: {en: In preparation, pt: Em preparação}
+books: {en: Books, pt: Livros}
+software: {en: Software, pt: Software}
+book: {en: Read online, pt: Ler em linha}
+book_title: {en: Book, pt: Livro}
+cover: {en: Cover of, pt: Capa do livro}
+talk: {en: Talks, pt: Comunicações}
+poster: {en: Posters, pt: Posters}
+link: {en: Open, pt: Abrir}
+slides_or_poster: {en: File, pt: Ficheiro}
+education: {en: Education, pt: Formação académica}
+appointments: {en: Appointments, pt: Experiência profissional}
+training: {en: Additional training, pt: Formação complementar}
+advising: {en: Advising, pt: Orientações}
+service: {en: Event organisation, pt: Organização de eventos}
+events: {en: Events attended, pt: Participação em eventos}
+skills: {en: Tools, pt: Ferramentas}
+download_cv: {en: Download CV (PDF), pt: Descarregar CV (PDF)}
+email: {en: Email, pt: Email}
+profiles: {en: Profiles, pt: Perfis}
+opportunities: {en: Collaboration and positions,
+                pt: Colaboração e oportunidades}
+updated: {en: Last updated, pt: Última actualização}

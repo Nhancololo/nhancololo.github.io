@@ -1,0 +1,94 @@
+# Local files go in static/ with the same relative path.
+courses:
+- title:
+    en: Introduction to Spatial Statistics (summer course, 30 hours)
+    pt: Introdução à Estatística Espacial (curso de verão, 30 horas)
+  meta: IME-USP, 2026
+  links:
+  - label:
+      en: Book
+      pt: Livro
+    url: https://introducao-a-estatistica-espacial.netlify.app/
+  - label:
+      en: Course page
+      pt: Página do curso
+    url: https://uspdigital.usp.br/apolo/apoObterAtividade?cod_oferecimentoatv=136584
+  items:
+  - title:
+      en: 'Lectures 1–2: fundamentals of spatial statistics'
+      pt: 'Aulas 1–2: fundamentos da estatística espacial'
+    links:
+    - label: Slides
+      url: Slides/Aula01.html
+    - label:
+        en: R script
+        pt: Script R
+      url: Slides/Aula02.R
+  - title:
+      en: 'Lectures 3–4: geostatistics'
+      pt: 'Aulas 3–4: geoestatística'
+    links:
+    - label: Slides
+      url: Slides/Aula03.html
+    - label:
+        en: R script
+        pt: Script R
+      url: Slides/Aula4.R
+  - title:
+      en: 'Lectures 5–6: areal data'
+      pt: 'Aulas 5–6: dados de área'
+    links:
+    - label: Slides
+      url: Slides/Aula5.html
+    - label:
+        en: R script
+        pt: Script R
+      url: Slides/Script_Aula6.R
+  - title:
+      en: 'Lectures 7–8: point processes'
+      pt: 'Aulas 7–8: processos pontuais'
+    links:
+    - label: Slides
+      url: Slides/Aula7.html
+    - label:
+        en: R script
+        pt: Script R
+      url: Slides/Aula08.R
+- title:
+    en: Introduction to Data Science (MAE5905), teaching assistant
+    pt: Introdução à Ciência de Dados (MAE5905), monitor
+  meta:
+    en: University of São Paulo, 2025–2026
+    pt: Universidade de São Paulo, 2025–2026
+  items:
+  - title:
+      en: Assignment 1
+      pt: Lista 1
+    links:
+    - label: PDF
+      url: MonitoriaCienciadeDados/GabaritoLista12026.pdf
+  - title:
+      en: Assignment 2
+      pt: Lista 2
+    links:
+    - label: PDF
+      url: MonitoriaCienciadeDados/Lista22026.pdf
+- title:
+    en: Introduction to Data Analysis (MAE0261), teaching assistant
+    pt: Introdução à Análise de Dados (MAE0261), monitor
+  meta:
+    en: University of São Paulo, 2025–2026
+    pt: Universidade de São Paulo, 2025–2026
+  items:
+  - title:
+      en: Assignment 1
+      pt: Lista 1
+    links:
+    - label: PDF
+      url: Monitoriaintrod_analise_de_dados/Gabarito__MAE0261___Lista_1.pdf
+  - title:
+      en: Assignment 2
+      pt: Lista 2
+    links:
+    - label: PDF
+      url: Monitoriaintrod_analise_de_dados/Gabarito__MAE0261___Lista_2.pdf

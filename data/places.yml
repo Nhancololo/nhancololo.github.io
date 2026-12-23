@@ -1,0 +1,42 @@
+# Your path, oldest first. The map draws one line between consecutive places.
+- id: inharrime
+  city: Inharrime
+  country: {en: Mozambique, pt: Moçambique}
+  lat: -24.4833
+  lon: 35.0333
+  period: "2017"
+  what: {en: Secondary school, pt: Ensino secundário}
+- id: chongoene
+  city: Chongoene
+  country: {en: Mozambique, pt: Moçambique}
+  lat: -25.00
+  lon: 33.78
+  period: 2018–2022
+  what:
+    en: BSc, Save University, and school teaching
+    pt: Licenciatura, Universidade Save, e docência
+- id: lavras
+  city: Lavras
+  country: {en: Brazil, pt: Brasil}
+  lat: -21.245
+  lon: -44.999
+  period: 2023–2024
+  what:
+    en: MSc, Federal University of Lavras
+    pt: Mestrado, Universidade Federal de Lavras
+- id: sao-paulo
+  city: São Paulo
+  country: {en: Brazil, pt: Brasil}
+  lat: -23.559
+  lon: -46.732
+  period: {en: since 2024, pt: desde 2024}
+  what: {en: "PhD, IME-USP", pt: "Doutoramento, IME-USP"}
+- id: castellon
+  city: Castellón
+  country: {en: Spain, pt: Espanha}
+  lat: 39.994
+  lon: -0.069
+  period: "2026"
+  what:
+    en: Visiting researcher, Universitat Jaume I
+    pt: Investigador visitante, Universitat Jaume I

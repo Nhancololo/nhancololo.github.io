@@ -1,0 +1,100 @@
+# Identity and settings. "en"/"pt" pairs are shown according to the language.
+name: Alex Monito Nhancololo
+url: https://nhancololo.github.io
+position:
+  en: PhD candidate in Statistics and Probability
+  pt: Doutorando em Estatística e Probabilidade
+affiliation:
+  en: Institute of Mathematics and Statistics, University of São Paulo
+  pt: Instituto de Matemática e Estatística, Universidade de São Paulo
+
+# Where you are now: the id of an entry in places.yml
+current_place: sao-paulo
+photo: assets/minha_foto.jpeg #https://github.com/Nhancololo.png    or assets/photo.jpg in static/
+
+cv_file: Alex_Nhancololo_CV.pdf
+
+# Visitor statistics: your GoatCounter code (see LEIAME.md). Empty = off.
+goatcounter: "alex-monito-nhancololo"
+
+map_style: https://tiles.openfreemap.org/styles/positron
+
+links:
+  - {label: Lattes,
+     url: "https://lattes.cnpq.br/1851789763743579"}
+  - {label: ORCID, url: "https://orcid.org/0000-0001-8438-2605"}
+  - {label: Google Scholar,
+     url: "https://scholar.google.com/citations?user=j500KPwAAAAJ"}
+  - {label: GitHub, url: "https://github.com/Nhancololo"}
+  - {label: LinkedIn,
+     url: "https://www.linkedin.com/in/alex-monito-nhancololo-3221a1282"}
+emails:
+  - amnhancololo@ime.usp.br
+  - amnhancololo@gmail.com
+
+bio:
+  en:
+    - >-
+      I am a PhD candidate at the Institute of Mathematics and Statistics of
+      the University of São Paulo (IME-USP), advised by
+      [Airlane Pereira Alencar](https://lattes.ime.usp.br/mae/membro-9189359969730039.html) and [Jorge Mateu](https://mateu.uji.es/).
+      From January to June 2026 I was a visiting researcher at Universitat
+      Jaume I, in Spain, working with [Jorge Mateu](https://mateu.uji.es/).
+    - >-
+      I hold an MSc in Statistics and Agricultural Experimentation from the
+      Federal University of Lavras, advised by
+      [João Domingos Scalon](http://lattes.cnpq.br/0962359014791482), an MSc
+      in Financial Engineering from WorldQuant University, an MBA in
+      Artificial Intelligence and Big Data from ICMC-USP and a BSc in
+      Mathematics and Statistics Education from Save University, in Mozambique.
+  pt:
+    - >-
+      Sou doutorando no Instituto de Matemática e Estatística da Universidade
+      de São Paulo (IME-USP), sob orientação de
+      [Airlane Pereira Alencar](https://lattes.ime.usp.br/mae/membro-9189359969730039.html) e [Jorge Mateu](https://mateu.uji.es/).
+      De Janeiro a Junho de 2026 fui investigador visitante na Universitat
+      Jaume I, em Espanha, a trabalhar com
+      [Jorge Mateu](https://mateu.uji.es/).
+    - >-
+      Sou mestre em Estatística e Experimentação Agropecuária pela
+      Universidade Federal de Lavras, sob orientação de
+      [João Domingos Scalon](http://lattes.cnpq.br/0962359014791482), mestre
+      em Engenharia Financeira pela WorldQuant University, com MBA em
+      Inteligência Artificial e Big Data pelo ICMC-USP e licenciatura em
+      Ensino de Matemática e Estatística pela Universidade Save, em Moçambique.
+
+interests_text:
+  en: >-
+    My research is in spatial and spatio-temporal statistics, with
+    applications to the social sciences, the environment, ecology,
+    agriculture and medicine.
+  pt: >-
+    Investigo em estatística espacial e espaço-temporal, com aplicações às
+    ciências sociais, ambiente, ecologia, agricultura e medicina.
+interests:
+  - en: Spatial and spatio-temporal point processes
+    pt: Processos pontuais espaciais e espaço-temporais
+  - en: Areal (lattice) data
+    pt: Dados de área
+  - en: Geostatistics
+    pt: Geoestatística
+  - en: Geospatial artificial intelligence (GeoAI)
+    pt: Inteligência artificial geoespacial (GeoAI)
+
+availability:
+  en:
+    - >-
+      I am open to research collaborations in statistical analysis and data
+      science.
+    - >-
+      I welcome proposals for postdoctoral positions and fellowships in
+      Statistics, Spatial Statistics or Biostatistics.
+    - I am also available for consulting and data science projects.
+  pt:
+    - >-
+      Estou aberto a colaborações de investigação em análise estatística e
+      ciência de dados.
+    - >-
+      Aceito propostas de pós-doutoramento e bolsas em Estatística,
+      Estatística Espacial ou Bioestatística.
+    - Também presto consultoria e participo em projectos de ciência de dados.

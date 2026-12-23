@@ -1,0 +1,105 @@
+# status: published, in_press, accepted, review or preparation
+# Add one with: source("R/build.R"); add_publication("10.xxxx/yyyy")
+- title: >-
+    Calibration algorithms for multiscale geographically and temporally
+    weighted regression: parameter recovery, uncertainty calibration, and
+    computational scaling
+  authors: [Nhancololo A. M., Mateu J., Kawaichi V. M., Alencar A. P.]
+  journal: Stochastic Environmental Research and Risk Assessment
+  year: 2026
+  status: in_press
+  doi: 10.1007/s00477-026-03423-8
+- title: >-
+    petioleFborder: a new R package to automatically detect leaf petioles by
+    using edge-based methodology
+  authors: [Paludo G. F., Nhancololo A. M., Bueno-Filho J. S. S.]
+  journal: Plant Biosystems
+  year: 2026
+  details: 160(4), 192
+  status: published
+  doi: 10.1007/s44473-026-00186-6
+- title: >-
+    Spatial characterization of species Copaifera langsdorffii and Xylopia
+    brasiliensis located in an urban forest fragment of the Atlantic Forest
+    domain
+  authors: [Oliveira W. A., Salvador R. C., Nhancololo A. M., Reis M. G.,
+            Mello J. M., Scalon J. D.]
+  journal: Ciência Rural
+  year: 2026
+  details: 56(1), e20240132
+  status: published
+  doi: 10.1590/0103-8478cr20240132
+- title: >-
+    National and regional temporal trends and forecasting of preterm birth in
+    Brazil: evidence from national birth data (2014–2023) with projections to
+    2030
+  authors: [Victor A., Nhancololo A. M., Bah H. A. F., Xavier S. P.,
+            Gotine A. R. M. E., Moreira V. A., Charles C. M.,
+            Cerqueira-Silva T., Rondó P. H.]
+  journal: BMC Pregnancy and Childbirth
+  year: 2025
+  details: 25, 1339
+  status: published
+  doi: 10.1186/s12884-025-08536-6
+- title: >-
+    Análise comparativa do desempenho de técnicas de krigagem na predição de
+    temperatura do ar em uma cidade de médio porte
+  authors: [Rodrigues Ferreira R., Nhancololo A. M., Pascoalino A.,
+            Galvani E.]
+  journal: E&S Engineering and Science
+  year: 2026
+  details: 15, 1–25
+  status: published
+- title: >-
+    Comparison between the laboratory method and the Stolf penetrometer in
+    soil density analysis: a study using geostatistical methods
+  authors: [Nhancololo A. M., Scalon J. D., Pereira F. A. C., Oliveira W. A.,
+            Silva B. M.]
+  journal: SIGMAE
+  year: 2024
+  details: "13"
+  status: published
+  doi: 10.29327/2520355.13.1-7
+- title: >-
+    Analysis of the potential of three-dimensional models in teaching and
+    learning spatial geometry in 9th grade: a case study of Chongoene
+    Secondary School
+  authors: [Nhancololo A. M., Cuinica A. S.]
+  journal: Kavenye Scientific Journal
+  year: 2023
+  details: 1, 44–60
+  status: published
+  url: https://www.researchgate.net/publication/378742882
+- title: >-
+    Behavior of regression models for area data with outliers: an application
+    to tuberculosis incidence
+  authors: [Damaceno G. P., Paludo G. F., Nhancololo A. M., Scalon J. D.,
+            Sabe E. M., da Silva G. F., Bueno-Filho J. S. S., da Silva D. M.]
+  journal: Sigmae
+  year: 2026
+  status: accepted
+  url: https://drive.google.com/file/d/1Zkho4q2LNPxIskSow0zbESTl3Imu_75B/view
+- title: Robust Bayesian spatio-temporal modeling of conflict data
+  authors: [Nhancololo A. M., Alencar A. P., Paludo G. F., Mateu J.,
+            Rahma A.]
+  journal: The American Statistician
+  year: 2026
+  status: accepted
+- title: >-
+    Just-in-time repression: modeling police violence against civilians in
+    Mozambique (1997–2025) with generalized additive models
+  authors: [Nhancololo A. M., Alencar A. P., Cuinica A. S., Paludo G. F.,
+            Damaceno G. P., Lhone M. A.]
+  status: review
+- title: >-
+    Spatial patterns of native tree species of an Atlantic Rainforest
+    fragment and its association to edaphic variables
+  authors: [Nhancololo A. M., Paludo G. F., Gianasi F. M., Oliveira W. A.]
+  status: review
+- title: A memory game that explores variability
+  authors: [Paludo G. F., Nhancololo A. M., Mendes A. M., Cayo A. C.,
+            Huacani R. C., Damaceno G. P., Bueno-Filho J. S. S.]
+  status: review
+- title: Log-Gaussian Cox processes
+  authors: [Nhancololo A. M., Mateu J., Alencar A. P.]
+  status: preparation

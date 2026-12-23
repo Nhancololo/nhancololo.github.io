@@ -1,0 +1,287 @@
+# Local files go in static/ with the same relative path.
+- area:
+    en: Financial engineering (MSc coursework)
+    pt: Engenharia financeira (trabalhos do mestrado)
+  groups:
+  - title:
+      en: Financial data
+      pt: Dados financeiros
+    items:
+    - title:
+        en: Exploratory analysis and yield curve
+        pt: Análise exploratória e curva de juros
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/FDP1.html
+    - title:
+        en: Exploratory data analysis
+        pt: Análise exploratória de dados
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/FDP2.html
+  - title:
+      en: Financial econometrics
+      pt: Econometria financeira
+    items:
+    - title:
+        en: Sensitivity to outliers
+        pt: Sensibilidade a outliers
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/FEP1.html
+    - title:
+        en: Regime change
+        pt: Mudança de regime
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/FEP2.html
+  - title:
+      en: Derivative pricing
+      pt: Apreçamento de derivativos
+    items:
+    - title:
+        en: Tree-based option pricing
+        pt: Apreçamento de opções com árvores
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/DPP1.html
+    - title:
+        en: Stochastic volatility
+        pt: Volatilidade estocástica
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/DPP2.html
+  - title:
+      en: Stochastic modeling
+      pt: Modelação estocástica
+    items:
+    - title:
+        en: Volatility smile
+        pt: Sorriso de volatilidade
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/SMP1.html
+    - title:
+        en: Reinforcement learning
+        pt: Aprendizagem por reforço
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/SMP2.html
+  - title:
+      en: Machine learning in finance
+      pt: Aprendizagem automática em finanças
+    items:
+    - title:
+        en: Learning-based trading
+        pt: Negociação baseada em aprendizagem
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/MLFP1.html
+    - title:
+        en: Classification models
+        pt: Modelos de classificação
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/MLFP2.html
+    - title:
+        en: Hyperparameter optimization
+        pt: Optimização de hiperparâmetros
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/MLFP3.html
+  - title:
+      en: Deep learning in finance
+      pt: Aprendizagem profunda em finanças
+    items:
+    - title:
+        en: Convolutional neural networks
+        pt: Redes neuronais convolucionais
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/Deep_Learning_GWP1F.html
+    - title:
+        en: Long short-term memory (LSTM)
+        pt: Long short-term memory (LSTM)
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/Deep_Learning_GWP2.html
+    - title:
+        en: MLP, LSTM and CNN with Gramian angular fields
+        pt: MLP, LSTM e CNN com campos angulares de Gram
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/Deep_Learning_GWP3F.html
+  - title:
+      en: Portfolio management
+      pt: Gestão de carteiras
+    items:
+    - title:
+        en: Constrained portfolio optimization
+        pt: Optimização de carteiras com restrições
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/PortFM1.html
+    - title:
+        en: Denoised portfolio optimization
+        pt: Optimização de carteiras com remoção de ruído
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/PortFM2.html
+    - title:
+        en: Optimal portfolio allocation
+        pt: Alocação óptima de carteiras
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/PortFM3.html
+  - title:
+      en: Risk management
+      pt: Gestão de risco
+    items:
+    - title:
+        en: Probabilistic graphs and Bayesian networks
+        pt: Grafos probabilísticos e redes Bayesianas
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/RisM1.html
+    - title:
+        en: Market regime detection and structural Bayesian forecasting
+        pt: Detecção de regimes de mercado e previsão Bayesiana estrutural
+      links:
+      - label:
+          en: Open
+          pt: Abrir
+        url: FinancialEngehering/RiskM2.html
+- area:
+    en: Statistics (graduate coursework, IME-USP)
+    pt: Estatística (trabalhos da pós-graduação, IME-USP)
+  groups:
+  - title:
+      en: Statistics behind machine learning (MAE5911)
+      pt: Estatística por trás da aprendizagem automática (MAE5911)
+    items:
+    - title:
+        en: Possibility measure
+        pt: Medida de possibilidade
+      links:
+      - label: PDF
+        url: MLStatistics/L1.pdf
+    - title:
+        en: Estimation methods
+        pt: Métodos de estimação
+      links:
+      - label: PDF
+        url: MLStatistics/L2.pdf
+    - title:
+        en: Neural networks
+        pt: Redes neuronais
+      links:
+      - label: PDF
+        url: MLStatistics/L3.pdf
+    - title:
+        en: P-value and neural networks
+        pt: Valor-p e redes neuronais
+      links:
+      - label: PDF
+        url: MLStatistics/P1.pdf
+    - title:
+        en: Multi-head attention and large language models
+        pt: Atenção multicabeça e modelos de linguagem
+      links:
+      - label: PDF
+        url: MLStatistics/P2.pdf
+  - title:
+      en: Advanced statistics I (MAE5834)
+      pt: Estatística avançada I (MAE5834)
+    items:
+    - title:
+        en: Assignment 1
+        pt: Lista 1
+      links:
+      - label: PDF
+        url: AdvancedStatistics/L1.pdf
+    - title:
+        en: Assignment 2
+        pt: Lista 2
+      links:
+      - label: PDF
+        url: AdvancedStatistics/L2.pdf
+    - title:
+        en: Assignment 3
+        pt: Lista 3
+      links:
+      - label: PDF
+        url: AdvancedStatistics/L3.pdf
+    - title:
+        en: Assignment 4
+        pt: Lista 4
+      links:
+      - label: PDF
+        url: AdvancedStatistics/L4.pdf
+    - title:
+        en: Assignment 5
+        pt: Lista 5
+      links:
+      - label: PDF
+        url: AdvancedStatistics/L5.pdf
+  - title:
+      en: Generalized linear models (MAE5763)
+      pt: Modelos lineares generalizados (MAE5763)
+    items:
+    - title:
+        en: Assignment 1
+        pt: Lista 1
+      links:
+      - label: PDF
+        url: MLG/L1.pdf
+    - title:
+        en: Assignment 2
+        pt: Lista 2
+      links:
+      - label: PDF
+        url: MLG/L2.pdf
+  - title:
+      en: Bayesian inference (MAE5748)
+      pt: Inferência Bayesiana (MAE5748)
+    items:
+    - title:
+        en: Dynamic linear models
+        pt: Modelos lineares dinâmicos
+      links:
+      - label: Slides
+        url: Bayesian/slides.pdf

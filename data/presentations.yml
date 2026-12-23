@@ -1,0 +1,156 @@
+# kind: talk or poster
+- year: 2026
+  kind: talk
+  authors: Nhancololo A. M.
+  title: 'Beyond i.i.d.: a practical guide to model selection for biometric data'
+  event: Graduate seminar, Federal University of Alfenas, Brazil
+- year: 2026
+  kind: poster
+  authors: Nhancololo A. M. et al.
+  title: Probabilistic similarity retrieval of intensity fields on metric graphs
+  event: Annual Meeting of the Brazilian Region of the International Biometric
+    Society (RBras)
+- year: 2026
+  kind: talk
+  authors: Nhancololo A. M., Mateu J., Alencar A. P.
+  title: 'Environmentally driven anisotropy for point processes: scalable and
+    identifiable LGCP'
+  event: 26th National Symposium on Probability and Statistics (SINAPE), Brazil
+- year: 2025
+  kind: talk
+  authors: Nhancololo A. M., Alencar A. P.
+  title: 'The dynamics of insurgent hotspots in Cabo Delgado, Mozambique: a Bayesian
+    spatio-temporal analysis (2017–2024)'
+  event: 6th Graduate Meeting in Statistics at IME-USP, São Paulo
+  url: https://drive.google.com/file/d/1njkjFxgrL-NGK5d-qCnuxhHohjaqDNXw/view
+- year: 2025
+  kind: talk
+  authors: Nhancololo A. M.
+  title: 'Terrorism in Cabo Delgado, Mozambique: a spatio-temporal analysis of
+    fatalities and their determinants (2017–2024) with forecasts to 2030'
+  event: 69th RBras and 21st SEAGRO, Vitória, Brazil
+  url: https://drive.google.com/file/d/1z71ZaLp6hSInL588_lLM9Pe_VjdPqvnc/view
+- year: 2024
+  kind: talk
+  authors: Nhancololo A. M. et al.
+  title: 'Geostatistical analysis of soil resistivity for cassava cultivation:
+    Lago Azul Farm, Pontal do Paranapanema, São Paulo'
+  event: XXXIII Postgraduate Congress of UFLA
+  url: https://drive.google.com/file/d/1cZyDKHRSTzG2U9cQZGi8riidFYjv6KEj/view
+- year: 2024
+  kind: talk
+  authors: Nhancololo A. M., Scalon J. D., Oliveira W. A., Ossifo M. E.
+  title: Characterization of the spatial pattern of fire incidents in the municipality
+    of Lavras, MG
+  event: Brazilian Region of the International Biometric Society (RBras)
+  url: https://drive.google.com/file/d/1cZyDKHRSTzG2U9cQZGi8riidFYjv6KEj/view
+- year: 2024
+  kind: talk
+  authors: Nhancololo A. M., Scalon J. D., Oliveira W. A.
+  title: 'Spatial modeling of point processes applied to forest ecology: a case
+    study with Siparuna guianensis'
+  event: Brazilian Region of the International Biometric Society (RBras)
+  url: https://drive.google.com/drive/folders/1t6V0e8-OpA6rpamz9cq0cwsuhfdWOQN9
+- year: 2023
+  kind: talk
+  authors: Nhancololo A. M., Scalon J. D., Oliveira W. A.
+  title: Estimation of bivariate models for point processes with spatial attraction
+    in native species
+  event: XXXII Postgraduate Congress of UFLA
+  url: https://drive.google.com/file/d/1cZyDKHRSTzG2U9cQZGi8riidFYjv6KEj/view
+- year: 2023
+  kind: talk
+  authors: Nhancololo A. M., Scalon J. D.
+  title: Textual data analysis using natural language processing in R
+  event: Seminar
+  url: https://drive.google.com/file/d/1iRTwmMuIIKOHb0XAlSCSPNt2x3AohBKm/view
+- year: 2021
+  kind: talk
+  authors: Nhancololo A. M.
+  title: Use of the fundamental principle of counting in the teaching and learning
+    of combinatorial analysis
+  event: UniSave Scientific Journeys
+  url: https://drive.google.com/file/d/1cZyDKHRSTzG2U9cQZGi8riidFYjv6KEj/view
+- year: 2021
+  kind: talk
+  authors: Nhancololo A. M.
+  title: Exploration of the mathematical knowledge involved in the activity of
+    a gravedigger
+  event: UniSave Scientific Journeys
+  url: https://drive.google.com/file/d/1cZyDKHRSTzG2U9cQZGi8riidFYjv6KEj/view
+- year: 2019
+  kind: talk
+  authors: Nhancololo A. M.
+  title: Teaching linear equation systems through problem solving
+  event: UniSave Scientific Journeys
+  url: https://drive.google.com/file/d/1cZyDKHRSTzG2U9cQZGi8riidFYjv6KEj/view
+- year: 2026
+  kind: poster
+  authors: Nhancololo A. M., Mateu J., Alencar A. P.
+  title: 'Environmentally driven anisotropy for point processes: scalable and
+    identifiable LGCP'
+  event: 12th International Conference on Spatio-Temporal Modelling (METMA XII),
+    Zaragoza, Spain
+  url: https://metma12.unizar.es/programme.html
+- year: 2025
+  kind: poster
+  authors: Nhancololo A. M., Macamo A. M., Cuinica A. S., Alencar A. P., Lhone
+    M. A.
+  title: Spatio-temporal variability of precipitation in the Limpopo River basin
+    (1984–2023)
+  event: '17th Minas Gerais Meeting of Statistics (MGEST), Lavras, Brazil'
+  url: https://drive.google.com/file/d/1UBZ3kWzeU3y9l3A7VTVEjrdlEfu9UuSX/view
+- year: 2025
+  kind: poster
+  authors: Nhancololo A. M., Cuinica A. S., Alencar A. P., Lhone M. A.
+  title: Analysis of police violence against civilians in Mozambique (1994–2025)
+  event: 'XIII Scientific Conference of Eduardo Mondlane University, Maputo'
+  url: https://drive.google.com/file/d/1AeUp5DpPOtjvBbT6iJmeCbvS8P1fa8pS/view
+- year: 2025
+  kind: poster
+  authors: Damaceno G., Paludo G. F., Nhancololo A. M., Sabe E., Silva G. F.,
+    Bueno-Filho J. S. S., Silva D. M., Scalon J. D.
+  title: Comparison of spatial statistical models for areal data with outliers
+  event: 69th RBras and 21st SEAGRO, Vitória, Brazil
+  url: https://drive.google.com/drive/folders/1V1ZiarkyEDwrtBpR9Ye6l02NCCspj0So
+- year: 2025
+  kind: poster
+  authors: Oliveira W. A., Elias R. S., Barros M. F., Rosa L. F., Nhancololo A.
+    M., Nascimento E. S., Nakamura L. R., Scalon J. D.
+  title: 'Impact of social indicators on infant mortality: an approach using distributional
+    models'
+  event: 69th RBras and 21st SEAGRO, Vitória, Brazil
+  url: https://drive.google.com/drive/folders/1V1ZiarkyEDwrtBpR9Ye6l02NCCspj0So
+- year: 2025
+  kind: poster
+  authors: Oliveira W. A., Barros M. F., Hoffmann Y. T., Rosa L. F., Nhancololo
+    A. M., Nakamura L. R., Scalon J. D.
+  title: Incorporating GMRF-based distributional models for analyzing violence
+    against women in Minas Gerais
+  event: 69th RBras and 21st SEAGRO, Vitória, Brazil
+  url: https://drive.google.com/drive/folders/1V1ZiarkyEDwrtBpR9Ye6l02NCCspj0So
+- year: 2025
+  kind: poster
+  authors: Paludo G. F., Mendes A. M. F., Damaceno G., Cayo A. W. C., Nhancololo
+    A. M., Bueno-Filho J. S. S.
+  title: A memory game that explores variability
+  event: 69th RBras and 21st SEAGRO, Vitória, Brazil
+  url: https://drive.google.com/drive/folders/1V1ZiarkyEDwrtBpR9Ye6l02NCCspj0So
+- year: 2024
+  kind: poster
+  authors: Scalon J. D., Oliveira W. A., Nhancololo A. M., Cordeiro L. L., Rosa
+    L. F.
+  title: Structured space-dependent calibration model
+  event: Brazilian Region of the International Biometric Society (RBras)
+- year: 2023
+  kind: poster
+  authors: Nhancololo A. M., Scalon J. D.
+  title: 'Comparison between the laboratory method and Stolf penetrometer in soil
+    density analysis: a study using geostatistical methods'
+  event: Mineiro Statistics Meeting (MGEST)
+- year: 2023
+  kind: poster
+  authors: Oliveira W. A., Scalon J. D., Nhancololo A. M.
+  title: 'Exploring methodologies for analysing non-stationary point processes:
+    an application in forest data'
+  event: XXXII Postgraduate Congress of UFLA

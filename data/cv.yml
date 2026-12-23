@@ -1,0 +1,165 @@
+# Feeds both the CV page and the CV PDF.
+education:
+  - when: {en: "2028 (expected)", pt: "2028 (previsto)"}
+    what: {en: PhD in Statistics and Probability,
+           pt: Doutoramento em Estatística e Probabilidade}
+    where: Institute of Mathematics and Statistics, University of São Paulo
+    note:
+      en: >-
+        Thesis on anisotropy in spatio-temporal point processes. Advisor:
+        Airlane Pereira Alencar. Co-advisor: Jorge Mateu, with a sandwich
+        period at Universitat Jaume I.
+      pt: >-
+        Tese sobre anisotropia em processos pontuais espaço-temporais.
+        Orientadora: Airlane Pereira Alencar. Co-orientador: Jorge Mateu, com
+        período sanduíche na Universitat Jaume I.
+  - when: "2026"
+    what: {en: MSc in Financial Engineering, pt: Mestrado em Engenharia Financeira}
+    where: WorldQuant University, USA
+    note:
+      en: >-
+        Thesis: Explainable deep reinforcement learning for risk-aware
+        portfolio allocation. Advisor: Saad Zaman.
+      pt: >-
+        Dissertação: aprendizagem por reforço profunda e explicável para
+        alocação de carteiras sensível ao risco. Orientador: Saad Zaman.
+  - when: "2026"
+    what: {en: MBA in Artificial Intelligence and Big Data,
+           pt: MBA em Inteligência Artificial e Big Data}
+    where: ICMC, University of São Paulo
+    note:
+      en: >-
+        Final project on probabilistic similarity retrieval of intensity
+        fields on metric graphs. Advisor: Caetano Traina Júnior.
+      pt: >-
+        Trabalho final sobre recuperação probabilística por similaridade de
+        campos de intensidade em grafos métricos. Orientador: Caetano Traina
+        Júnior.
+  - when: "2024"
+    what: {en: MSc in Statistics and Agricultural Experimentation,
+           pt: Mestrado em Estatística e Experimentação Agropecuária}
+    where: Federal University of Lavras, Brazil
+    note:
+      en: >-
+        Thesis on univariate spatial point processes applied to tree species in
+        natural forests. Advisor: João Domingos Scalon.
+      pt: >-
+        Dissertação sobre processos pontuais espaciais univariados aplicados a
+        espécies arbóreas em florestas naturais. Orientador: João Domingos
+        Scalon.
+  - when: "2022"
+    what: {en: BSc in Mathematics and Statistics Education,
+           pt: Licenciatura em Ensino de Matemática e Estatística}
+    where: Save University (formerly Pedagogical University of Gaza), Mozambique
+    note:
+      en: "Advisor: André Silvestre Cuinica."
+      pt: "Orientador: André Silvestre Cuinica."
+appointments:
+  - when: "2026"
+    what: {en: Visiting researcher (January to June),
+           pt: Investigador visitante (Janeiro a Junho)}
+    where: Universitat Jaume I, Spain
+  - when: "2026"
+    what: {en: "Lecturer, summer course in Spatial Statistics (30 hours)",
+           pt: "Docente do curso de verão em Estatística Espacial (30 horas)"}
+    where: IME, University of São Paulo
+  - when: 2025–2026
+    what: {en: "Teaching assistant, MAE5905 and MAE0261",
+           pt: "Monitor de MAE5905 e MAE0261"}
+    where: University of São Paulo
+  - when: "2022"
+    what: {en: Data analyst, pt: Analista de dados}
+    where: GALP Total Energy
+  - when: 2020–2021
+    what: {en: High school mathematics teacher,
+           pt: Professor de Matemática do ensino secundário}
+    where: Chongoene Secondary School, Mozambique
+  - when: 2018–2021
+    what: {en: "Teaching assistant, Algebra, Calculus and Geometry",
+           pt: "Monitor de Álgebra, Cálculo e Geometria"}
+    where: Save University
+awards:
+  - when: "2026"
+    what: {en: Honourable mention, pt: Menção honrosa}
+    where: >-
+      III Brazilian Symposium on Human Biometeorology, for work on kriging of
+      urban air temperature, with R. R. Ferreira and E. Galvani
+    url: Figures/certificado-mencao-honrosa.pdf
+  - when: "2025"
+    what: {en: Best Dissertation Award 2024, pt: Prémio de Melhor Dissertação 2024}
+    where: >-
+      Graduate Program in Statistics and Agricultural Experimentation, UFLA
+    url: https://drive.google.com/file/d/1Jy_SdzXbSc6LFSphsRfYIEos3CFWT9R7/view
+  - when: "2025"
+    what: {en: "Third place, Spatial AI Challenge 2024",
+           pt: "Terceiro lugar, Spatial AI Challenge 2024"}
+    where: I-GUIDE, with Julian Huang and Yue Lin (University of Chicago)
+    url: https://i-guide.io/spatial-ai-challenge-2024/winner-announcement/
+  - when: "2025"
+    what:
+      en: Certificate in Foundations of Financial Engineering, with distinction
+      pt: >-
+        Certificado em Fundamentos de Engenharia Financeira, com distinção
+    where: WorldQuant University
+    url: https://www.credly.com/badges/2c7e75af-07a7-47a2-a5ce-939ed6710086
+  - when: "2017"
+    what: {en: "Outstanding student, poultry production course",
+           pt: "Estudante destacado no curso de avicultura"}
+    where: Secondary School of Inharrime
+training:
+  - when: "2024"
+    what: Basic English, A1 (68 hours)
+    where: Federal University of Lavras
+  - when: "2024"
+    what: Introduction to Dendrology (12 hours)
+    where: Federal University of Lavras
+  - when: "2023"
+    what: XIV Summer Program DES/ICET (20 hours)
+    where: Federal University of Lavras
+  - when: "2024"
+    what: Data Analysis with Python (73 hours)
+    where: ESALQ, University of São Paulo
+  - when: "2024"
+    what: "Applied AI Lab: Deep Learning for Computer Vision (16 weeks)"
+    where: WorldQuant University
+    url: https://www.wqu.edu/ai-lab-computer-vision
+  - when: "2024"
+    what: Applied Data Science Lab (16 weeks)
+    where: WorldQuant University
+  - when: "2023"
+    what: Applied Geostatistics to Precision Agriculture (20 hours)
+    where: UNICAMP
+  - when: "2023"
+    what: Introduction to Precision Agriculture and its Technologies (16 hours)
+    where: UNICAMP
+  - when: "2017"
+    what: "Poultry Farming and Electrical Installation (32 hours each)"
+    where: Mozambique
+advising:
+  - when: "2026"
+    what: >-
+      Advisor of Isabel Castro Nharre (in progress): Spatio-temporal analysis
+      of drought variability and trends in Gaza province (1995–2025)
+    where: Save University
+  - when: "2025"
+    what: >-
+      Co-advisor of Armindo Manuel Macamo: Spatio-temporal variability of
+      precipitation in the Limpopo River basin (1984–2023)
+    where: Save University
+service:
+  - when: "2025"
+    what: Organisation of the XVI Summer Program DES-ICET
+    where: Federal University of Lavras
+  - when: "2023"
+    what: Organisation of the 6th UFLA Open Doors exhibition
+    where: Federal University of Lavras
+events:
+  - {when: "2026", what: "26th National Symposium on Probability and Statistics (SINAPE); III Brazilian Symposium on Human Biometeorology; RBras Annual Meeting"}
+  - {when: "2026", what: "12th International Conference on Spatio-Temporal Modelling (METMA XII), Zaragoza"}
+  - {when: "2025", what: "6th Graduate Meeting in Statistics, IME-USP; 17th Minas Gerais Meeting of Statistics (MGEST); 69th RBras and 21st SEAGRO"}
+  - {when: "2024", what: "RBras, 16th MGEST, XXXII UFLA Postgraduate Congress and workshops in data science and statistics teaching"}
+  - {when: "2023", what: "UniSave Scientific Journeys, forums and symposia on racial equality policies, and English language workshops"}
+  - {when: "2018–2021", what: "UniSave Scientific Journeys"}
+skills:
+  - "R, Python, SQL"
+  - "Microsoft Office, LibreOffice, SPSS, SISVAR"
