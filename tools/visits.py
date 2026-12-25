@@ -3,6 +3,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -16,8 +17,16 @@ def get(query):
         API + "/stats/locations?" + urllib.parse.urlencode(query),
         headers={"Authorization": "Bearer " + os.environ["GOATCOUNTER_TOKEN"],
                  "Content-Type": "application/json"})
-    with urllib.request.urlopen(request, timeout=30) as reply:
-        return json.load(reply)
+    for wait in (10, 30, 60, None):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as reply:
+                return json.load(reply)
+        except urllib.error.URLError as error:
+            body = error.read() if hasattr(error, "read") else b""
+            print(error, body[:300].decode(errors="replace"), file=sys.stderr)
+            if wait is None or getattr(error, "code", 0) in (401, 403):
+                raise
+            time.sleep(wait)
 
 
 def totals(name):
