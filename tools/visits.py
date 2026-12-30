@@ -21,7 +21,7 @@ def get(query):
         try:
             with urllib.request.urlopen(request, timeout=30) as reply:
                 return json.load(reply)
-        except urllib.error.URLError as error:
+        except OSError as error:
             body = error.read() if hasattr(error, "read") else b""
             print(error, body[:300].decode(errors="replace"), file=sys.stderr)
             if wait is None or getattr(error, "code", 0) in (401, 403):
@@ -42,7 +42,14 @@ def totals(name):
     return {"total": sum(r["count"] for r in rows), "countries": countries}
 
 
-data = {name: totals(name) for name in ("site", "book")}
+try:
+    data = {name: totals(name) for name in ("site", "book")}
+except OSError as error:
+    if getattr(error, "code", 0) in (401, 403):
+        raise
+    # no output file, so the totals already published are kept
+    print(f"::warning::GoatCounter unavailable, totals not updated: {error}")
+    sys.exit(0)
 data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
 with open(sys.argv[1], "w", encoding="utf-8") as out:
     json.dump(data, out)

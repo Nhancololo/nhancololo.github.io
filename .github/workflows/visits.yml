@@ -9,7 +9,7 @@ jobs:
   totals:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: read GoatCounter
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
@@ -19,6 +19,7 @@ jobs:
           TOKEN: ${{ github.token }}
         run: |
           cd out
+          [ -f visits.json ] || exit 0
           git init -q -b stats
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
